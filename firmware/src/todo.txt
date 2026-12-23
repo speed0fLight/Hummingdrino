@@ -1,0 +1,8 @@
+1. Initialize all components
+- IMU
+- List others
+
+2. Prepare for flight (Input, IMU Calibration, etc)
+Input
+
+3. Flight tests
